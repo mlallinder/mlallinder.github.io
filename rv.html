@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Dad's New RV — Shopping List</title>
+    <meta name="description" content="Nine things to pick up before the first trip in the new RV.">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#1f3d36">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="rv.css">
+</head>
+
+<body>
+    <header class="hero">
+        <svg class="scene" viewBox="0 0 800 220" aria-hidden="true">
+            <circle cx="660" cy="62" r="34" fill="#f4b942"/>
+            <path d="M0 190 140 70l90 80 80-60 150 100z" fill="#2f5a4f"/>
+            <path d="M330 190 520 85l110 75 70-40 100 70z" fill="#3b6b5d"/>
+            <g fill="#14302a">
+                <path d="m70 190 28-70 28 70z"/><path d="m110 190 22-52 22 52z"/><path d="m690 190 30-78 30 78z"/>
+            </g>
+            <rect y="188" width="800" height="32" fill="#14302a"/>
+            <!-- camper -->
+            <g transform="translate(300 100)">
+                <path d="M10 8h150q28 0 36 30l8 30v22H0V18Q0 8 10 8z" fill="#f7f1e3"/>
+                <rect x="0" y="62" width="204" height="10" fill="#d9642c"/>
+                <rect x="18" y="24" width="38" height="26" rx="5" fill="#7fb7c9"/>
+                <rect x="72" y="24" width="28" height="62" rx="4" fill="#d9d0bb"/>
+                <circle cx="94" cy="56" r="3" fill="#14302a"/>
+                <path d="M152 24h16q14 0 19 14l5 16h-40z" fill="#7fb7c9"/>
+                <g fill="#14302a" stroke="#f7f1e3" stroke-width="5">
+                    <circle cx="44" cy="90" r="17"/><circle cx="162" cy="90" r="17"/>
+                </g>
+            </g>
+        </svg>
+        <p class="kicker">Before the first trip</p>
+        <h1>Dad's New RV Shopping List</h1>
+        <p class="lede">Nine things to grab before hitting the road. Check each one off as you buy it.</p>
+    </header>
+
+    <main>
+        <div class="progress">
+            <p aria-live="polite"><strong id="count">0</strong> of 9 bought</p>
+            <div class="bar" aria-hidden="true"><span id="fill"></span></div>
+            <button type="button" id="reset">Clear checks</button>
+        </div>
+
+        <ol class="cards">
+            <li class="card">
+                <div class="art">
+                    <svg viewBox="0 0 240 150" role="img" aria-label="Keypad door lock">
+                        <rect x="80" y="12" width="80" height="126" rx="14" fill="#2b2f33"/>
+                        <g fill="#e8e4da"><circle cx="103" cy="38" r="8"/><circle cx="120" cy="38" r="8"/><circle cx="137" cy="38" r="8"/><circle cx="103" cy="58" r="8"/><circle cx="120" cy="58" r="8"/><circle cx="137" cy="58" r="8"/></g>
+                        <rect x="92" y="84" width="56" height="18" rx="9" fill="#b9bec4"/>
+                        <circle cx="120" cy="119" r="9" fill="#b9bec4"/><path d="M120 114v10" stroke="#2b2f33" stroke-width="3"/>
+                        <circle cx="190" cy="80" r="16" fill="#d9642c"/><circle cx="190" cy="76" r="4" fill="#fff"/><path d="M190 96v26m0-8h9" stroke="#d9642c" stroke-width="6" fill="none"/>
+                    </svg>
+                </div>
+                <div class="body">
+                    <h2>Keyless Entry RV Lock</h2>
+                    <p>Swaps out the factory handle so you can get in with a keypad or key fob. Factory RV keys are often shared across many rigs, so it is a security upgrade too.</p>
+                    <ul>
+                        <li>Measure the door cutout first (2.75&Prime; &times; 3.75&Prime; is a common size)</li>
+                        <li>Keep a backup key somewhere outside the RV</li>
+                    </ul>
+                    <p class="meta"><span class="price">About $70–$340</span> <span class="tag">RVLock, Lippert, Bauer</span></p>
+                    <label class="buy"><input type="checkbox" data-id="lock"> Bought it</label>
+                </div>
+            </li>
+
+            <li class="card">
+                <div class="art">
+                    <svg viewBox="0 0 240 150" role="img" aria-label="Coiled water hose">
+                        <g fill="none" stroke="#2f7fb5" stroke-width="10">
+                            <ellipse cx="112" cy="80" rx="62" ry="50"/><ellipse cx="112" cy="80" rx="45" ry="35"/><ellipse cx="112" cy="80" rx="28" ry="20"/>
+                            <path d="M174 80c2 30 20 46 44 44" stroke-linecap="round"/>
+                        </g>
+                        <rect x="207" y="115" width="18" height="18" rx="3" fill="#c9a227"/>
+                        <path d="M196 24s14 17 14 27a14 14 0 0 1-28 0c0-10 14-27 14-27z" fill="#7fb7c9"/>
+                    </svg>
+                </div>
+                <div class="body">
+                    <h2>Collapsible Drinking Water Hose</h2>
+                    <p>Fills the fresh tank or connects to campground water. A flexible or collapsible one packs into a much smaller space.</p>
+                    <ul>
+                        <li>Must say <strong>drinking water safe</strong> and lead-free (not a garden hose)</li>
+                        <li>25 ft is a good start; add a water pressure regulator</li>
+                    </ul>
+                    <p class="meta"><span class="price">About $20–$70</span> <span class="tag">Camco, Kohree</span></p>
+                    <label class="buy"><input type="checkbox" data-id="hose"> Bought it</label>
+                </div>
+            </li>
+
+            <li class="card">
+                <div class="art">
+                    <svg viewBox="0 0 240 150" role="img" aria-label="Two-person camp chair with a dog">
+                        <path d="M45 135 190 72M195 135 50 72" stroke="#3a3f44" stroke-width="6" stroke-linecap="round"/>
+                        <rect x="42" y="30" width="156" height="58" rx="12" fill="#3b6b5d"/>
+                        <rect x="36" y="84" width="168" height="20" rx="10" fill="#2f5a4f"/>
+                        <path d="M120 34v50" stroke="#2f5a4f" stroke-width="4"/>
+                        <g fill="#c98a4b">
+                            <ellipse cx="155" cy="72" rx="23" ry="20"/><circle cx="155" cy="44" r="18"/>
+                            <ellipse cx="138" cy="44" rx="7" ry="14" fill="#8a5a2e"/><ellipse cx="172" cy="44" rx="7" ry="14" fill="#8a5a2e"/>
+                            <ellipse cx="145" cy="92" rx="8" ry="6"/><ellipse cx="166" cy="92" rx="8" ry="6"/>
+                        </g>
+                        <g fill="#14302a"><circle cx="148" cy="40" r="2.5"/><circle cx="162" cy="40" r="2.5"/><ellipse cx="155" cy="50" rx="4.5" ry="3.5"/></g>
+                    </svg>
+                </div>
+                <div class="body">
+                    <h2>2-Person Camp Chair (Room for the Dog)</h2>
+                    <p>A camp loveseat gives your dog a spot right next to you. The Kelty Low Loveseat is a popular pick, pitched as room for two (and/or your dog).</p>
+                    <ul>
+                        <li>Check the weight rating for you plus the dog</li>
+                        <li>Tough fabric holds up better to claws</li>
+                    </ul>
+                    <p class="meta"><span class="price">About $130</span> <span class="tag">Kelty Low Loveseat</span></p>
+                    <label class="buy"><input type="checkbox" data-id="chair"> Bought it</label>
+                </div>
+            </li>
+
+            <li class="card">
+                <div class="art">
+                    <svg viewBox="0 0 240 150" role="img" aria-label="Shower head spraying water">
+                        <path d="M62 140c-20-40 0-70 48-82" fill="none" stroke="#9aa3ab" stroke-width="9" stroke-linecap="round"/>
+                        <path d="m103 46 42-30 30 40-44 22z" fill="#c7cdd3"/>
+                        <path d="m131 78 44-22" stroke="#6d757d" stroke-width="9" stroke-linecap="round"/>
+                        <g stroke="#2f7fb5" stroke-width="5" stroke-linecap="round" stroke-dasharray="7 11">
+                            <path d="m139 87 6 50M153 80l20 52M167 73l36 46M178 66l46 34"/>
+                        </g>
+                    </svg>
+                </div>
+                <div class="body">
+                    <h2>High-Pressure Shower Head</h2>
+                    <p>RV water pressure can feel weak. A high-pressure, water-saving head makes showers better without draining the tank.</p>
+                    <ul>
+                        <li>Get one with an on/off (pause) switch for boondocking</li>
+                        <li>Many switches only trickle rather than fully shut off</li>
+                    </ul>
+                    <p class="meta"><span class="price">About $15–$30+</span> <span class="tag">Oxygenics and others</span></p>
+                    <label class="buy"><input type="checkbox" data-id="shower"> Bought it</label>
+                </div>
+            </li>
+
+            <li class="card">
+                <div class="art">
+                    <svg viewBox="0 0 240 150" role="img" aria-label="Wheel chock against a tire">
+                        <circle cx="96" cy="68" r="58" fill="#2b2f33"/><circle cx="96" cy="68" r="30" fill="#c7cdd3"/><circle cx="96" cy="68" r="9" fill="#6d757d"/>
+                        <path d="M128 130h80v-10l-52-42q-4 32-28 52z" fill="#f4b942"/>
+                        <path d="m160 130 0-34m18 34v-20m18 20v-8" stroke="#b9831b" stroke-width="5"/>
+                        <rect x="10" y="129" width="220" height="7" rx="3" fill="#8b8f86"/>
+                    </svg>
+                </div>
+                <div class="body">
+                    <h2>Wheel Chocks</h2>
+                    <p>Wedges that keep the RV from rolling when parked or being unhitched. An easy, cheap safety item.</p>
+                    <ul>
+                        <li>Buy at least two, sized to the tire</li>
+                        <li>Rubber or heavy resin grips better than light plastic</li>
+                    </ul>
+                    <p class="meta"><span class="price">About $10–$30 a pair</span> <span class="tag">Camco, Hopkins</span></p>
+                    <label class="buy"><input type="checkbox" data-id="chocks"> Bought it</label>
+                </div>
+            </li>
+
+            <li class="card">
+                <div class="art">
+                    <svg viewBox="0 0 240 150" role="img" aria-label="Stacked leveling blocks">
+                        <g fill="#d9642c" stroke="#8f3d16" stroke-width="3">
+                            <rect x="30" y="102" width="180" height="28" rx="4"/><rect x="52" y="74" width="136" height="28" rx="4"/><rect x="74" y="46" width="92" height="28" rx="4"/>
+                        </g>
+                        <g fill="#f08b55">
+                            <path d="M40 96h8v6h-8zM192 96h8v6h-8zM62 68h8v6h-8zM170 68h8v6h-8zM84 40h10v6H84zM115 40h10v6h-10zM146 40h10v6h-10z"/>
+                        </g>
+                    </svg>
+                </div>
+                <div class="body">
+                    <h2>Leveling Blocks</h2>
+                    <p>Stacked under the low-side tires so the RV sits level. You sleep better and many RV fridges work properly.</p>
+                    <ul>
+                        <li>A 10-pack with a storage bag covers most sites</li>
+                        <li>Check the weight rating against the loaded RV</li>
+                    </ul>
+                    <p class="meta"><span class="price">About $35–$50</span> <span class="tag">Camco, VEVOR, Andersen</span></p>
+                    <label class="buy"><input type="checkbox" data-id="blocks"> Bought it</label>
+                </div>
+            </li>
+
+            <li class="card">
+                <div class="art">
+                    <svg viewBox="0 0 240 150" role="img" aria-label="Sewer hose resting on supports">
+                        <rect x="10" y="130" width="220" height="7" rx="3" fill="#8b8f86"/>
+                        <g stroke="#3a3f44" stroke-width="7" stroke-linecap="round" fill="none">
+                            <path d="m42 128 14-68 14 68M106 128l14-52 14 52M170 128l14-36 14 36"/>
+                        </g>
+                        <path d="M14 42 226 92" stroke="#b9bec4" stroke-width="24" stroke-linecap="round"/>
+                        <path d="M14 42 226 92" stroke="#7d848b" stroke-width="24" stroke-dasharray="3 9"/>
+                    </svg>
+                </div>
+                <div class="body">
+                    <h2>Sewer Hose Supports</h2>
+                    <p>A folding cradle that holds the sewer hose on a steady downhill slope so it drains completely.</p>
+                    <ul>
+                        <li>Match the length to the hose (10–20 ft is typical)</li>
+                        <li>Pack disposable gloves next to it</li>
+                    </ul>
+                    <p class="meta"><span class="price">About $25–$40</span> <span class="tag">Camco and others</span></p>
+                    <label class="buy"><input type="checkbox" data-id="sewer"> Bought it</label>
+                </div>
+            </li>
+
+            <li class="card">
+                <div class="art">
+                    <svg viewBox="0 0 240 150" role="img" aria-label="Hammock between two trees">
+                        <g fill="#3b6b5d"><circle cx="28" cy="30" r="24"/><circle cx="212" cy="30" r="24"/></g>
+                        <path d="M28 40v96M212 40v96" stroke="#8a5a2e" stroke-width="12" stroke-linecap="round"/>
+                        <path d="m32 58 28 22m148-22-28 22" stroke="#3a3f44" stroke-width="3"/>
+                        <path d="M58 79q62 78 124 0-62 30-124 0z" fill="#d9642c"/>
+                        <path d="M75 94q45 34 90 0" stroke="#f4b942" stroke-width="5" fill="none"/>
+                    </svg>
+                </div>
+                <div class="body">
+                    <h2>Hammock</h2>
+                    <p>For afternoon naps at the campsite. A nylon camping hammock stuffs down to about the size of a grapefruit.</p>
+                    <ul>
+                        <li>Use wide tree-friendly straps</li>
+                        <li>No good trees? Get one with a folding stand</li>
+                    </ul>
+                    <p class="meta"><span class="price">Roughly $25–$70</span> <span class="tag">ENO, Wise Owl</span></p>
+                    <label class="buy"><input type="checkbox" data-id="hammock"> Bought it</label>
+                </div>
+            </li>
+
+            <li class="card">
+                <div class="art">
+                    <svg viewBox="0 0 240 150" role="img" aria-label="Pair of binoculars">
+                        <g fill="#2b2f33">
+                            <path d="M62 30h36l12 92H40z"/><path d="M142 30h36l22 92h-70z"/>
+                            <rect x="102" y="52" width="36" height="24" rx="6"/>
+                            <rect x="66" y="16" width="28" height="18" rx="5"/><rect x="146" y="16" width="28" height="18" rx="5"/>
+                        </g>
+                        <g fill="#7fb7c9" stroke="#c7cdd3" stroke-width="6"><circle cx="75" cy="112" r="30"/><circle cx="165" cy="112" r="30"/></g>
+                        <path d="M62 104q6-10 18-10M152 104q6-10 18-10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="body">
+                    <h2>Binoculars</h2>
+                    <p>For wildlife, birds and far-off views. An 8&times;42 pair is the easy all-around choice: bright, steady and not too heavy.</p>
+                    <ul>
+                        <li>Look for waterproof and fog-proof</li>
+                        <li>Higher zoom (10&times; or 12&times;) is harder to hold steady</li>
+                    </ul>
+                    <p class="meta"><span class="price">Roughly $60–$200</span> <span class="tag">Nikon, Vortex, Celestron</span></p>
+                    <label class="buy"><input type="checkbox" data-id="binoculars"> Bought it</label>
+                </div>
+            </li>
+        </ol>
+    </main>
+
+    <footer>
+        <p>Prices are ballpark figures from December 2026 and will vary by store. Happy camping, Dad!</p>
+    </footer>
+
+    <script>
+        // Remember what has been bought, on this device only.
+        const KEY = "rv-list-bought";
+        const boxes = [...document.querySelectorAll(".buy input")];
+
+        let saved = [];
+        try { saved = JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { }
+
+        function update() {
+            const bought = boxes.filter(box => box.checked);
+            document.getElementById("count").textContent = bought.length;
+            document.getElementById("fill").style.width = (bought.length / boxes.length * 100) + "%";
+            boxes.forEach(box => box.closest(".card").classList.toggle("done", box.checked));
+            try { localStorage.setItem(KEY, JSON.stringify(bought.map(box => box.dataset.id))); } catch (e) { }
+        }
+
+        boxes.forEach(box => {
+            box.checked = saved.includes(box.dataset.id);
+            box.addEventListener("change", update);
+        });
+
+        document.getElementById("reset").addEventListener("click", () => {
+            boxes.forEach(box => box.checked = false);
+            update();
+        });
+
+        update();
+    </script>
+</body>
+
+</html>
