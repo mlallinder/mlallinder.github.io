@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    color: #23302c;
+    background: #f7f1e3;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Fraunces", Georgia, serif;
+    line-height: 1.15;
+}
+
+a {
+    color: #a8461a;
+}
+
+.hero {
+    text-align: center;
+    color: #f7f1e3;
+    background: #1f3d36;
+    padding: 2.5rem 1rem;
+}
+
+.kicker {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #f4b942;
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 6vw, 3.25rem);
+    font-weight: 800;
+    margin: 0.4rem 0 0.6rem;
+}
+
+.lede {
+    color: #cfded8;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+nav a {
+    color: #f7f1e3;
+    border: 1px solid #7fa598;
+    border-radius: 20px;
+    padding: 0.35rem 1rem;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    background: #f7f1e3;
+    color: #1f3d36;
+}
+
+main {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+section {
+    padding-top: 2.5rem;
+}
+
+section h2 {
+    font-size: 1.9rem;
+}
+
+.intro {
+    color: #55645f;
+    margin-bottom: 1.25rem;
+}
+
+.stops {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+    gap: 1.5rem;
+}
+
+.stop {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px -8px rgba(31, 61, 54, 0.35);
+    padding-bottom: 1.25rem;
+}
+
+.stop header {
+    background: linear-gradient(160deg, #e3f0f3, #fbecd0);
+    padding: 1.25rem;
+}
+
+.stop h3 {
+    font-size: 1.4rem;
+}
+
+.drive {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: #a8461a;
+    margin: 0.25rem 0;
+}
+
+.stop h4 {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.75rem;
+    color: #3b6b5d;
+    padding: 1.25rem 1.25rem 0.5rem;
+}
+
+.stop ul {
+    list-style: none;
+    padding: 0 1.25rem;
+}
+
+.stop li + li {
+    margin-top: 0.75rem;
+}
+
+.stop li a {
+    font-weight: 700;
+}
+
+.where {
+    font-size: 0.85rem;
+    color: #66736f;
+}
+
+.tip {
+    margin: 1rem 1.25rem 0;
+    padding: 0.75rem 1rem;
+    border-left: 4px solid #f4b942;
+    background: #fbf3df;
+    font-size: 0.95rem;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #66736f;
+    padding: 2.5rem 1rem;
+}
